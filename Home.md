@@ -6,4 +6,4 @@ so... lets do that.
 
 How do I make another page; 
 
-[link to page 2](page 2)
+[link to page 2](https://github.com/skolk/PersonalDev/wiki/Page-2!)
